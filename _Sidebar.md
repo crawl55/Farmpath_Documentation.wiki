@@ -8,3 +8,4 @@
 - [Events and Calendar](Events-and-Calendar)
 - [Backup, Sync, and Import Export](Backup-Sync-and-Import-Export)
 - [Settings, Payments, and Subscription](Settings-Payments-and-Subscription)
+- [Support](Contact Support)
