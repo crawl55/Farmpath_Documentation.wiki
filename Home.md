@@ -12,6 +12,7 @@ If you are new to FarmPath, read these pages first:
 - [Animal Management](Animal-Management)
 - [Accounting and Mileage](Accounting-and-Mileage)
 - [Backup, Sync, and Import Export](Backup-Sync-and-Import-Export)
+- [Legal Documentation](Legal-Documentation)
 
 ## Wiki Pages
 
@@ -22,6 +23,7 @@ If you are new to FarmPath, read these pages first:
 - [Events and Calendar](Events-and-Calendar)
 - [Backup, Sync, and Import Export](Backup-Sync-and-Import-Export)
 - [Settings, Payments, and Subscription](Settings-Payments-and-Subscription)
+- [Legal Documentation](Legal-Documentation)
 
 ## What FarmPath Includes
 

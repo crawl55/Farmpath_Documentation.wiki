@@ -86,6 +86,10 @@ From there, users can:
 
 Billing and subscription handling are tied to Apple, and live pricing is supplied through the in-app purchase flow.
 
+## Legal Documentation
+
+Open [Legal Documentation](Legal-Documentation) to review the FarmPath Terms of Service, Privacy Policy, EULA, subscription terms, refund policy, data deletion policy, data security policy, commercial use license, backup responsibility notice, future features notice, and data governance policy.
+
 ## Troubleshooting Tips
 
 ### Dashboard or Widget Issues
