@@ -9,3 +9,4 @@
 - [Backup, Sync, and Import Export](Backup-Sync-and-Import-Export)
 - [Settings, Payments, and Subscription](Settings-Payments-and-Subscription)
 - [Legal Documentation](Legal-Documentation)
+- [Contact Support](Support)
