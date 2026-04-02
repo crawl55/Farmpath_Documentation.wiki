@@ -11,7 +11,7 @@ FarmPath is designed around a dashboard-first workflow. Before entering a lot of
    - **Appearance**
    - **Navigation Settings**
    - **Farm Fitness Tracker**
-4. Open **Payment Accounts** if you want payment buttons on sales.
+4. Open **Payment Accounts** if you want payment buttons on sales, this is where you can present your customer with a custom QR code linked to your social payment accounts.
 5. Open **Backup & Sync** and decide how you want to protect your data.
 6. Create your first herd, product, place, and vehicle before recording regular activity.
 
